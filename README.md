@@ -103,16 +103,15 @@ An IoT-oriented water-quality monitoring project exploring the use of sensor dat
 - Helped create learning opportunities that reached **100+ students**.
 - Collaborate with peers through technical discussions, knowledge sharing, and student-community activities.
 
+
 ## GitHub
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Keshavk1&show_icons=true&theme=tokyonight&hide_border=true" alt="Keshav's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Keshavk1&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</p>
+![Keshav's GitHub statistics](https://github-stats-extended.vercel.app/api?username=Keshavk1&show_icons=true&theme=tokyonight&hide_border=true)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Keshavk1&style=flat&color=blue" alt="Profile views" />
-</p>
+![Most used languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Keshavk1&layout=compact&theme=tokyonight&hide_border=true)
+
+![Profile views](https://komarev.com/ghpvc/?username=Keshavk1&style=flat&color=blue)
+
 
 ## Connect
 
